@@ -1,8 +1,7 @@
 
 <p align="center">
   <img src="./profile-banner.png" width="100%" alt="Profile Banner">
-</p>
-<h1 align="center">Hey, I'm Hashim Raza 👋</h1>
+</p><h1>Hey, I'm Hashim Raza 👋</h1>
 
 ### CS Student | Aspiring Software Developer | Lifelong Learner
 
